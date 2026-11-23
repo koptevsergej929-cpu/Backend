@@ -12,6 +12,9 @@ namespace TestingPlatform.Infrastructure.Data
         public DbSet<Models.Group> Groups => Set<Models.Group>();
         public DbSet<Direction> Directions => Set<Direction>();
         public DbSet<Course> Courses => Set<Course>();
+        public DbSet<Test> Tests { get; set; }
+        public DbSet<Answer> Answers { get; set; }
+        public DbSet<Question> Questions { get; set; }
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
         {
 

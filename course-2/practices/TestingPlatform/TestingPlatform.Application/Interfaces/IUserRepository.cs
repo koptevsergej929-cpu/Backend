@@ -1,18 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using TestingPlatform.Models;
+﻿using TestingPlatform.Application.Dtos;
 
-namespace TestingPlatform.Application.Interfaces
+namespace TestingPlatform.Application.Interfaces;
+
+public interface IUserRepository
 {
-    public interface IUserRepository
-    {
-        Task<List<User>> GetAllAsync();
-        Task<User> GetByIdAsync(int id);
-        Task<int> CreateAsync(User user);
-        Task UpdateAsync(User user);
-        Task DeleteAsync(int id);
-    }
+    Task<IEnumerable<UserDto>> GetAllAsync();
+    Task<UserDto> GetByIdAsync(int id);
+    Task<int> CreateAsync(UserDto userDto);
+    Task UpdateAsync(UserDto userDto);
+    Task DeleteAsync(int id);
 }

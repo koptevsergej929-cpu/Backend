@@ -1,6 +1,8 @@
 ﻿using AutoMapper;
 using TestingPlatform.API.Requests.Group;
+using TestingPlatform.API.Requests.User;
 using TestingPlatform.API.Responses.Group;
+using TestingPlatform.API.Responses.User;
 using TestingPlatform.Application.Dtos;
 
 namespace TestingPlatform.API.Mappings
@@ -11,6 +13,10 @@ namespace TestingPlatform.API.Mappings
         {
             // Dto -> Response
             CreateMap<GroupDto, GroupResponse>();
+
+            CreateMap<UserDto, UserResponse>();
+            CreateMap<CreateUserRequest, UserDto>();
+            CreateMap<UpdateUserRequest, UserDto>();
 
             // Request -> Dto
             CreateMap<CreateGroupRequest, GroupDto>()

@@ -10,13 +10,13 @@ namespace TestingPlatform.Models
         public bool IsRepeatable { get; set; }
         public TestType Type { get; set; }
         public AnswerType AnswerType { get; set; }
-        public DateTimeOffset CreatedAt { get; set; }
-        public DateTimeOffset PublishedAt { get; set; }
-        public DateTimeOffset Deadline { get; set; }
-        public int DurationMinutes { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime PublishedAt { get; set; }
+        public DateTime Deadline { get; set; }
+        public int? DurationMinutes { get; set; }
         public bool IsPublic { get; set; }
-        public int PassingScore { get; set; }
-        public int MaxAttempts { get; set; }
+        public int? PassingScore { get; set; }
+        public int? MaxAttempts { get; set; }
         public List<Question> Questions { get; set; }
         public List<Student> Students { get; set; }
         public List<Project> Projects { get; set; }

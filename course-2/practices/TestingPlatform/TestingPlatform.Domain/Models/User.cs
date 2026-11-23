@@ -17,6 +17,7 @@ namespace TestingPlatform.Models
         public string LastName { get; set; }
         public UserRole Role { get; set; }
         public DateTimeOffset CreatedAt { get; set; } = DateTimeOffset.UtcNow;
+        public string PasswordHash { get; set; }
         public Student? Student { get; set; }
     }
 }

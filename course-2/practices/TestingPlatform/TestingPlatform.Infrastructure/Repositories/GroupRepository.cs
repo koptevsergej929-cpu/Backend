@@ -3,6 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using TestingPlatform.Application.Dtos;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Infrastructure.Data;
+using TestingPlatform.Infrastructure.Exceptions;
 using TestingPlatform.Models;
 
 namespace TestingPlatform.Infrastructure.Repositories
@@ -33,7 +34,7 @@ namespace TestingPlatform.Infrastructure.Repositories
 
             if (group is null)
             {
-                throw new Exception("Группа не найдена.");
+                throw new EntityNotFoundException("Группа не найдена.");
             }
 
             return mapper.Map<GroupDto>(group);

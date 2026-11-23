@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using TestingPlatform.API.Middlewares;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Application.Mapping;
 using TestingPlatform.Infrastructure.Data;
@@ -14,10 +15,17 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddScoped<IGroupRepository, GroupRepository>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
+builder.Services.AddScoped<IStudentRepository, StudentRepository>();
+builder.Services.AddScoped<ITestRepository, TestRepository>();
+builder.Services.AddScoped<IAnswerRepository, AnswerRepository>();
 
 builder.Services.AddAutoMapper(cfg => cfg.AddMaps("TestingPlatform.Infrastructure"));
 
-
+builder.Services.AddAutoMapper(cfg =>
+{
+    cfg.AddMaps("TestingPlatform.API"); // Где лежат Profiles для Request/Response
+    cfg.AddMaps("TestingPlatform.Infrastructure"); // Где лежат Profiles для Dto/Domain
+});
 
 
 builder.Services.AddScoped<IGroupRepository, GroupRepository>();
@@ -49,6 +57,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+
+app.UseMiddleware<ExceptionMiddleware>();
 
 app.UseAuthorization();
 
