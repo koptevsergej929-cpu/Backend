@@ -1,35 +1,47 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
+using TestingPlatform.Application.Dtos;
+using TestingPlatform.Application.Interfaces;
 
-namespace TestingPlatform.Controllers
+namespace TestingPlatform.API.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class QuestionsController(IQuestionRepository questionRepository, IMapper mapper) : ControllerBase
 {
-    [Route("api/[controller]")]
-    [ApiController]
-    public class QuestionsController : ControllerBase
+    [HttpGet]
+    public async Task<IActionResult> GetAll()
     {
-        [HttpGet]
-        public IActionResult GetAllQuestions() => Ok("Список всех вопросов");
-
-        [HttpGet("{id}")]
-        public IActionResult GetQuestionById(int id)
-        {
-            if (id == 1)
-                return Ok("Вопрос 1");
-            return NotFound();
-        }
-
-        [HttpGet("by-test/{testId}")]
-        public IActionResult GetQuestionsByTestId(int testId) => Ok($"Вопросы для теста {testId}");
-
-        [HttpPost]
-        public IActionResult CreateQuestion() => Created("/api/questions/1", "Вопрос создан");
-
-        [HttpPut("{id}")]
-        public IActionResult UpdateQuestion(int id) => NoContent();
-
-        [HttpDelete("{id}")]
-        public IActionResult DeleteQuestion(int id) => NoContent();
+        var questions = await questionRepository.GetAllAsync();
+        return Ok(questions);
     }
 
-}
+    [HttpGet("{id:int}")]
+    public async Task<IActionResult> GetById(int id)
+    {
+        var question = await questionRepository.GetByIdAsync(id);
+        return Ok(question);
+    }
 
+    [HttpPost]
+    public async Task<IActionResult> Create([FromBody] QuestionDto dto)
+    {
+        var id = await questionRepository.CreateAsync(dto);
+        return StatusCode(StatusCodes.Status201Created, new { Id = id });
+    }
+
+    [HttpPut("{id:int}")]
+    public async Task<IActionResult> Update(int id, [FromBody] QuestionDto dto)
+    {
+        if (id != dto.Id) return BadRequest();
+        await questionRepository.UpdateAsync(dto);
+        return NoContent();
+    }
+
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        await questionRepository.DeleteAsync(id);
+        return NoContent();
+    }
+}

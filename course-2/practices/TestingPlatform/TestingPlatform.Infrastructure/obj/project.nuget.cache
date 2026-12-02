@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "7NhivGh+nSQ=",
+  "dgSpecHash": "CmCl7MErENo=",
   "success": true,
   "projectFilePath": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\admin\\.nuget\\packages\\automapper\\16.2.0\\automapper.16.2.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.entityframeworkcore\\8.0.31\\microsoft.entityframeworkcore.8.0.31.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\8.0.31\\microsoft.entityframeworkcore.abstractions.8.0.31.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\8.0.31\\microsoft.entityframeworkcore.analyzers.8.0.31.nupkg.sha512",
@@ -24,5 +25,30 @@
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.14.0\\microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.0\\system.diagnostics.diagnosticsource.10.0.0.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "У пакета \"AutoMapper\" 16.2.0 есть известная уязвимость https://github.com/advisories/GHSA-6vhm-j9h7-f9gh (уровень серьезности: высокий)",
+      "projectPath": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "У пакета \"AutoMapper\" 16.2.0 есть известная уязвимость https://github.com/advisories/GHSA-gpwp-5797-mjff (уровень серьезности: высокий)",
+      "projectPath": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
 }

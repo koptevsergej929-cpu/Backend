@@ -3,8 +3,88 @@
   "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\requests\\auth\\authrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\requests\\auth\\authrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\mappings\\authprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\mappings\\authprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\responses\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\responses\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BE77B2-53AF-4FD5-9B0C-66DF7838C5E9}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BE77B2-53AF-4FD5-9B0C-66DF7838C5E9}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|solutionrelative:testingplatform.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\testingplatform.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\testingplatform.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\testscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\testscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\answercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\answercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\mapping\\questionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\mapping\\questionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\repositories\\questionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\repositories\\questionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\iquestionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\iquestionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\dtos\\questiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\dtos\\questiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\mappings\\testprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,16 +99,8 @@
       "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\requests\\user\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -45,14 +117,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E749A03-DF5E-4FDE-8789-D762E23C2FD0}|TestingPlatform.Infrastructure\\TestingPlatform.Infrastructure.csproj|solutionrelative:testingplatform.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\answercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\answercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\mappings\\answerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -119,10 +183,6 @@
       "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\ianswerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\itestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\itestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -145,14 +205,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6CECA897-2B8B-4B1B-A7C4-0F5768FEFAF8}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2BE77B2-53AF-4FD5-9B0C-66DF7838C5E9}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2BE77B2-53AF-4FD5-9B0C-66DF7838C5E9}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|solutionrelative:testingplatform.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|solutionrelative:testingplatform\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0BD4960F-E5E9-5EAC-B352-F3BE315058DF}|TestingPlatform\\TestingPlatform.API.csproj|c:\\users\\admin\\desktop\\pazzle-portfolio\\course-2\\practices\\testingplatform\\testingplatform\\mappings\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -186,72 +238,122 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "TestProfile.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\TestProfile.cs",
-              "RelativeDocumentMoniker": "TestingPlatform\\Mappings\\TestProfile.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\TestProfile.cs",
-              "RelativeToolTip": "TestingPlatform\\Mappings\\TestProfile.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwC4AAAAFAAAAAAAAAA==",
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TestingPlatform\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T18:01:46.345Z",
+              "WhenOpened": "2026-11-30T17:33:58.47Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TestRepository.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
-              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAgwAEAAAAkAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "AuthProfile.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\AuthProfile.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Mappings\\AuthProfile.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\AuthProfile.cs",
+              "RelativeToolTip": "TestingPlatform\\Mappings\\AuthProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T17:57:21.236Z",
+              "WhenOpened": "2026-11-30T17:32:03.051Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Responses\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Responses\\Auth\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Responses\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "TestingPlatform\\Responses\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T17:15:35.705Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AnswerRepository.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
-              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T18:03:50.794Z",
+              "WhenOpened": "2026-11-30T17:29:56.237Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AuthRequest.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Auth\\AuthRequest.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Auth\\AuthRequest.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Auth\\AuthRequest.cs",
+              "RelativeToolTip": "TestingPlatform\\Requests\\Auth\\AuthRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:28:47.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:21:45.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:20:16.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\UserLoginDto.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Dtos\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:19:33.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "TestsController.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\TestsController.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\TestsController.cs",
               "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\TestsController.cs",
               "RelativeToolTip": "TestingPlatform\\Controllers\\TestsController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwA0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T17:45:33.94Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T17:45:33.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TestingPlatform.API.csproj",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\TestingPlatform.API.csproj",
+              "RelativeDocumentMoniker": "TestingPlatform\\TestingPlatform.API.csproj",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\TestingPlatform.API.csproj",
+              "RelativeToolTip": "TestingPlatform\\TestingPlatform.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T17:38:32.708Z"
             },
             {
               "$type": "Document",
@@ -261,87 +363,9 @@
               "RelativeDocumentMoniker": "TestingPlatform\\Program.cs",
               "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Program.cs",
               "RelativeToolTip": "TestingPlatform\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-21T17:09:02.143Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "StudentDto.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\StudentDto.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\StudentDto.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\StudentDto.cs",
-              "RelativeToolTip": "TestingPlatform.Application\\Dtos\\StudentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T16:55:32.494Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TestDto.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\TestDto.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\TestDto.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\TestDto.cs",
-              "RelativeToolTip": "TestingPlatform.Application\\Dtos\\TestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T17:51:24.86Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "GroupRepository.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
-              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAEAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T17:57:56.864Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "StudentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
-              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T16:58:20.877Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CreateUserRequest.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
-              "RelativeDocumentMoniker": "TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
-              "RelativeToolTip": "TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:09:12.557Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "AnswerController.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\AnswerController.cs",
-              "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\AnswerController.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\AnswerController.cs",
-              "RelativeToolTip": "TestingPlatform\\Controllers\\AnswerController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:49:51.734Z",
               "EditorCaption": ""
             },
             {
@@ -352,14 +376,231 @@
               "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\UserController.cs",
               "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\UserController.cs",
               "RelativeToolTip": "TestingPlatform\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:47:33.385Z",
+              "WhenOpened": "2026-11-18T17:47:33.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnswerController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\AnswerController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\AnswerController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\AnswerController.cs",
+              "RelativeToolTip": "TestingPlatform\\Controllers\\AnswerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:49:51.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\User.cs",
+              "RelativeToolTip": "TestingPlatform.Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T17:18:50.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T17:15:35.705Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "TestingPlatform\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T17:10:36.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuestionsController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\QuestionsController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\QuestionsController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\QuestionsController.cs",
+              "RelativeToolTip": "TestingPlatform\\Controllers\\QuestionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:20:50.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "QuestionDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\QuestionDto.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\QuestionDto.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\QuestionDto.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Dtos\\QuestionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:17:58.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IQuestionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IQuestionRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IQuestionRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IQuestionRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\IQuestionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:19:18.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuestionProfile.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Mapping\\QuestionProfile.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Mapping\\QuestionProfile.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Mapping\\QuestionProfile.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Mapping\\QuestionProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:20:10.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuestionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\QuestionRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\QuestionRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\QuestionRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\QuestionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:16:13.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T17:27:26.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AnswerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\AnswerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T18:03:50.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\StudentDto.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\StudentDto.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Dtos\\StudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T16:55:32.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TestDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\TestDto.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\TestDto.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\TestDto.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Dtos\\TestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T17:51:24.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\TestRepository.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T17:57:21.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TestProfile.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\TestProfile.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Mappings\\TestProfile.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\TestProfile.cs",
+              "RelativeToolTip": "TestingPlatform\\Mappings\\TestProfile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T18:01:46.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\GroupRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T17:57:56.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T16:58:20.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
+              "RelativeToolTip": "TestingPlatform\\Requests\\User\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:09:12.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
               "Title": "AnswerProfile.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\AnswerProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Mappings\\AnswerProfile.cs",
@@ -367,12 +608,11 @@
               "RelativeToolTip": "TestingPlatform\\Mappings\\AnswerProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:43:57.274Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:43:57.274Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 30,
               "Title": "GroupProfile.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\GroupProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Mappings\\GroupProfile.cs",
@@ -380,12 +620,11 @@
               "RelativeToolTip": "TestingPlatform\\Mappings\\GroupProfile.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:39:21.592Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:39:21.592Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 33,
               "Title": "AnswerResponse.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Responses\\Answer\\AnswerResponse.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Responses\\Answer\\AnswerResponse.cs",
@@ -393,12 +632,11 @@
               "RelativeToolTip": "TestingPlatform\\Responses\\Answer\\AnswerResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:34:25.105Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:34:25.105Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 35,
               "Title": "UserResponse.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Responses\\User\\UserResponse.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Responses\\User\\UserResponse.cs",
@@ -406,12 +644,11 @@
               "RelativeToolTip": "TestingPlatform\\Responses\\User\\UserResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:15:25.351Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:15:25.351Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 36,
               "Title": "TestResponse.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Responses\\Test\\TestResponse.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Responses\\Test\\TestResponse.cs",
@@ -419,12 +656,11 @@
               "RelativeToolTip": "TestingPlatform\\Responses\\Test\\TestResponse.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:16:40.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:16:40.262Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 37,
               "Title": "CreateTestRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Test\\CreateTestRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Test\\CreateTestRequest.cs",
@@ -432,12 +668,11 @@
               "RelativeToolTip": "TestingPlatform\\Requests\\Test\\CreateTestRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:11:53.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:11:53.726Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 34,
               "Title": "AnswerDto.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\AnswerDto.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\AnswerDto.cs",
@@ -445,12 +680,11 @@
               "RelativeToolTip": "TestingPlatform.Application\\Dtos\\AnswerDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T18:06:22.347Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T18:06:22.347Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 31,
               "Title": "UserProfile.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Mapping\\UserProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Mapping\\UserProfile.cs",
@@ -458,12 +692,11 @@
               "RelativeToolTip": "TestingPlatform.Infrastructure\\Mapping\\UserProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T17:02:51.113Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-21T17:02:51.113Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 32,
               "Title": "UserDto.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Dtos\\UserDto.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Dtos\\UserDto.cs",
@@ -471,12 +704,11 @@
               "RelativeToolTip": "TestingPlatform.Application\\Dtos\\UserDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T16:54:16.893Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-21T16:54:16.893Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 38,
               "Title": "UpdateTestRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Test\\UpdateTestRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Test\\UpdateTestRequest.cs",
@@ -484,12 +716,11 @@
               "RelativeToolTip": "TestingPlatform\\Requests\\Test\\UpdateTestRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:12:27.16Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:12:27.16Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 39,
               "Title": "UpdateUserRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\User\\UpdateUserRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\User\\UpdateUserRequest.cs",
@@ -497,12 +728,11 @@
               "RelativeToolTip": "TestingPlatform\\Requests\\User\\UpdateUserRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:10:58.485Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:10:58.485Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 40,
               "Title": "UpdateAnswerRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Answer\\UpdateAnswerRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Answer\\UpdateAnswerRequest.cs",
@@ -510,12 +740,11 @@
               "RelativeToolTip": "TestingPlatform\\Requests\\Answer\\UpdateAnswerRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:14:22.374Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:14:22.374Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 41,
               "Title": "CreateAnswerRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Answer\\CreateAnswerRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Answer\\CreateAnswerRequest.cs",
@@ -523,12 +752,11 @@
               "RelativeToolTip": "TestingPlatform\\Requests\\Answer\\CreateAnswerRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T17:13:45.814Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T17:13:45.814Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 42,
               "Title": "EntityNotFoundException.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Exceptions\\EntityNotFoundException.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Exceptions\\EntityNotFoundException.cs",
@@ -540,7 +768,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 44,
               "Title": "IAnswerRepository.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IAnswerRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IAnswerRepository.cs",
@@ -552,19 +780,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "ExceptionMiddleware.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
-              "RelativeDocumentMoniker": "TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
-              "RelativeToolTip": "TestingPlatform\\Middlewares\\ExceptionMiddleware.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T17:27:26.553Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 43,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Data\\AppDbContext.cs",
@@ -576,7 +792,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 48,
               "Title": "TestProfile.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Mapping\\TestProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Mapping\\TestProfile.cs",
@@ -588,7 +804,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 45,
               "Title": "ITestRepository.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\ITestRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\ITestRepository.cs",
@@ -600,7 +816,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 46,
               "Title": "Test.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\Test.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\Test.cs",
@@ -612,7 +828,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 49,
               "Title": "Attempt.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\Attempt.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\Attempt.cs",
@@ -624,7 +840,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 47,
               "Title": "Course.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\Course.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\Course.cs",
@@ -636,7 +852,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 50,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IUserRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IUserRepository.cs",
@@ -648,19 +864,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "StudentsController.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\StudentsController.cs",
-              "RelativeDocumentMoniker": "TestingPlatform\\Controllers\\StudentsController.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Controllers\\StudentsController.cs",
-              "RelativeToolTip": "TestingPlatform\\Controllers\\StudentsController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwCkAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T17:10:36.648Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 51,
               "Title": "StudentProfile.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Mappings\\StudentProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Mappings\\StudentProfile.cs",
@@ -672,7 +876,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 52,
               "Title": "StudentResponse.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Student\\StudentResponse.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Student\\StudentResponse.cs",
@@ -684,19 +888,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\User.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\User.cs",
-              "RelativeToolTip": "TestingPlatform.Domain\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T17:18:50.29Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 53,
               "Title": "UpdateStudentRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Student\\UpdateStudentRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Student\\UpdateStudentRequest.cs",
@@ -708,7 +900,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 54,
               "Title": "CreateStudentRequest.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform\\Requests\\Student\\CreateStudentRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform\\Requests\\Student\\CreateStudentRequest.cs",
@@ -720,7 +912,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 55,
               "Title": "StudentProfile.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastructure\\Mapping\\StudentProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastructure\\Mapping\\StudentProfile.cs",
@@ -732,7 +924,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 56,
               "Title": "IStudentRepository.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\pazzle-portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IStudentRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IStudentRepository.cs",

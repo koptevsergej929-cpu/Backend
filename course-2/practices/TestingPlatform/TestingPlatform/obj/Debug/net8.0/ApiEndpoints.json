@@ -1,5 +1,84 @@
 [
   {
+    "ContainingType": "TestingPlatform.API.Controllers.AnswerController",
+    "Method": "GetAll",
+    "RelativePath": "api/Answer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.AnswerController",
+    "Method": "Create",
+    "RelativePath": "api/Answer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TestingPlatform.API.Requests.Answer.CreateAnswerRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.AnswerController",
+    "Method": "GetById",
+    "RelativePath": "api/Answer/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.AnswerController",
+    "Method": "Update",
+    "RelativePath": "api/Answer/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "TestingPlatform.API.Requests.Answer.UpdateAnswerRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.AnswerController",
+    "Method": "Delete",
+    "RelativePath": "api/Answer/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "TestingPlatform.API.Controllers.GroupsController",
     "Method": "GetAllGroups",
     "RelativePath": "api/Groups",
@@ -79,8 +158,8 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "TestingPlatform.Controllers.QuestionsController",
-    "Method": "GetAllQuestions",
+    "ContainingType": "TestingPlatform.API.Controllers.QuestionsController",
+    "Method": "GetAll",
     "RelativePath": "api/Questions",
     "HttpMethod": "GET",
     "IsController": true,
@@ -89,18 +168,24 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "TestingPlatform.Controllers.QuestionsController",
-    "Method": "CreateQuestion",
+    "ContainingType": "TestingPlatform.API.Controllers.QuestionsController",
+    "Method": "Create",
     "RelativePath": "api/Questions",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TestingPlatform.Application.Dtos.QuestionDto",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "TestingPlatform.Controllers.QuestionsController",
-    "Method": "GetQuestionById",
+    "ContainingType": "TestingPlatform.API.Controllers.QuestionsController",
+    "Method": "GetById",
     "RelativePath": "api/Questions/{id}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -115,8 +200,8 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "TestingPlatform.Controllers.QuestionsController",
-    "Method": "UpdateQuestion",
+    "ContainingType": "TestingPlatform.API.Controllers.QuestionsController",
+    "Method": "Update",
     "RelativePath": "api/Questions/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
@@ -126,13 +211,18 @@
         "Name": "id",
         "Type": "System.Int32",
         "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "TestingPlatform.Application.Dtos.QuestionDto",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "TestingPlatform.Controllers.QuestionsController",
-    "Method": "DeleteQuestion",
+    "ContainingType": "TestingPlatform.API.Controllers.QuestionsController",
+    "Method": "Delete",
     "RelativePath": "api/Questions/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
@@ -140,22 +230,6 @@
     "Parameters": [
       {
         "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "TestingPlatform.Controllers.QuestionsController",
-    "Method": "GetQuestionsByTestId",
-    "RelativePath": "api/Questions/by-test/{testId}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "testId",
         "Type": "System.Int32",
         "IsRequired": true
       }
@@ -238,35 +312,15 @@
   },
   {
     "ContainingType": "TestingPlatform.Controllers.TestsController",
-    "Method": "GetAllTests",
-    "RelativePath": "api/Tests",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "TestingPlatform.Controllers.TestsController",
-    "Method": "CreateTest",
+    "Method": "Create",
     "RelativePath": "api/Tests",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "TestingPlatform.Controllers.TestsController",
-    "Method": "GetTestById",
-    "RelativePath": "api/Tests/{id}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
     "Parameters": [
       {
-        "Name": "id",
-        "Type": "System.Int32",
+        "Name": "request",
+        "Type": "TestingPlatform.API.Requests.Test.CreateTestRequest",
         "IsRequired": true
       }
     ],
@@ -274,7 +328,7 @@
   },
   {
     "ContainingType": "TestingPlatform.Controllers.TestsController",
-    "Method": "UpdateTest",
+    "Method": "Update",
     "RelativePath": "api/Tests/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
@@ -284,13 +338,18 @@
         "Name": "id",
         "Type": "System.Int32",
         "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "TestingPlatform.API.Requests.Test.UpdateTestRequest",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
     "ContainingType": "TestingPlatform.Controllers.TestsController",
-    "Method": "DeleteTest",
+    "Method": "Delete",
     "RelativePath": "api/Tests/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
@@ -356,6 +415,85 @@
         "Name": "top",
         "Type": "System.Int32",
         "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.UserController",
+    "Method": "GetAll",
+    "RelativePath": "api/User",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.UserController",
+    "Method": "Create",
+    "RelativePath": "api/User",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TestingPlatform.API.Requests.User.CreateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.UserController",
+    "Method": "GetById",
+    "RelativePath": "api/User/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.UserController",
+    "Method": "Update",
+    "RelativePath": "api/User/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "TestingPlatform.API.Requests.User.UpdateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestingPlatform.API.Controllers.UserController",
+    "Method": "Delete",
+    "RelativePath": "api/User/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": []

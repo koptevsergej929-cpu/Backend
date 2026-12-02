@@ -1,7 +1,9 @@
 ﻿using AutoMapper;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using TestingPlatform.API.Requests.Test;
+using TestingPlatform.API.Responses.Test;
 using TestingPlatform.Application.Dtos;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Infrastructure.Repositories;
@@ -12,26 +14,14 @@ namespace TestingPlatform.Controllers
     [ApiController]
     public class TestsController(ITestRepository testRepository, IMapper mapper) : ControllerBase
     {
-        [HttpGet]
-        [HttpGet]
-        public IActionResult GetAllTests() => Ok("Список тестов");
 
-        [HttpGet("{id}")]
-        public IActionResult GetTestById(int id)
+        [HttpGet("manage")]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> GetTestsForManager([FromQuery] bool? isPublic, [FromQuery] List<int> groupIds, [FromQuery] List<int> studentIds)
         {
-            if (id == 1)
-                return Ok("Тест 1");
-            return NotFound();
+            var tests = await testRepository.GetAllAsync(isPublic, groupIds, studentIds);
+            return Ok(mapper.Map<IEnumerable<TestResponse>>(tests));
         }
-
-        [HttpPost]
-        public IActionResult CreateTest() => Created("/api/tests/1", "Создан тест с ID=1");
-
-        [HttpPut("{id}")]
-        public IActionResult UpdateTest(int id) => NoContent();
-
-        [HttpDelete("{id}")]
-        public IActionResult DeleteTest(int id) => NoContent();
 
         [HttpGet("stats/count-by-type")]
         public async Task<IActionResult> GetTestCountByType()

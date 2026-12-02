@@ -7,6 +7,8 @@ using TestingPlatform.Application.Interfaces;
 
 namespace TestingPlatform.API.Controllers
 {
+    [ApiController]
+    [Route("api/[controller]")]
     public class AnswerController(IAnswerRepository answerRepository, IMapper mapper) : ControllerBase
     {
         [HttpGet]

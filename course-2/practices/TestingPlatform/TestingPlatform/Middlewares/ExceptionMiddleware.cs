@@ -1,43 +1,38 @@
-﻿using TestingPlatform.API.Exceptions;
+﻿using TestingPlatform.Infrastructure.Exceptions;
 
-namespace TestingPlatform.API.Middlewares
+namespace TestingPlatform.API.Middlewares;
+
+public class ExceptionMiddleware(RequestDelegate next, ILogger<ExceptionMiddleware> logger)
 {
-    public class ExceptionMiddleware
+    public async Task InvokeAsync(HttpContext httpContext)
     {
-        private RequestDelegate _next;
-        public ExceptionMiddleware(RequestDelegate next)
+        try
         {
-            _next = next;
+            await next(httpContext);
         }
-
-        public async Task InvokeAsync(HttpContext context)
+        catch (Exception exception)
         {
-            try
+            // ЛОГИРОВАНИЕ ОШИБКИ
+            logger.LogError(exception, "Exception: {Message}", exception.Message);
+
+            var errorCodeResponse = exception switch
             {
-                await _next(context);
-            }
-            catch (Exception exception)
-            {
-                var errorCodeResponse = exception switch
-                {
-                    InvalidOperationException exc => new CodeAndMessage(StatusCodes.Status400BadRequest, exc.Message),
-                    ArgumentException exc => new CodeAndMessage(StatusCodes.Status400BadRequest, exc.Message),
-                    EntityNotFoundException exc => new CodeAndMessage(StatusCodes.Status404NotFound, exc.Message),
-                    _ => new CodeAndMessage(StatusCodes.Status500InternalServerError, "Internal server error")
-                };
-                await HandleExceptionAsync(context, errorCodeResponse);
-            }
+                InvalidOperationException exc => new CodeAndMessage(StatusCodes.Status400BadRequest, exc.Message),
+                ArgumentException exc => new CodeAndMessage(StatusCodes.Status400BadRequest, exc.Message),
+                EntityNotFoundException exc => new CodeAndMessage(StatusCodes.Status404NotFound, exc.Message),
+                _ => new CodeAndMessage(StatusCodes.Status500InternalServerError, "Internal server error")
+            };
+            await HandleExceptionAsync(httpContext, errorCodeResponse);
         }
-
-        private async Task HandleExceptionAsync(HttpContext context, CodeAndMessage errorCodeResponse)
-        {
-            context.Response.ContentType = "application/json";
-            context.Response.StatusCode = errorCodeResponse.HttpStatusCode;
-
-            await context.Response.WriteAsJsonAsync(new { message = errorCodeResponse.Message });
-        }
-
-        private record struct CodeAndMessage(int HttpStatusCode, string Message);
     }
-}
 
+    private async Task HandleExceptionAsync(HttpContext context, CodeAndMessage errorCodeResponse)
+    {
+        context.Response.ContentType = "application/json";
+        context.Response.StatusCode = errorCodeResponse.HttpStatusCode;
+
+        await context.Response.WriteAsJsonAsync(new { message = errorCodeResponse.Message });
+    }
+
+    private record struct CodeAndMessage(int HttpStatusCode, string Message);
+}

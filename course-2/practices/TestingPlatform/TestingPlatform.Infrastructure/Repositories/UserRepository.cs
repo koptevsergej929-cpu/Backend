@@ -35,8 +35,12 @@ public class UserRepository(AppDbContext appDbContext, IMapper mapper) : IUserRe
     {
         var user = mapper.Map<User>(userDto);
 
-        // В модели User есть поле PasswordHash, берем пароль из Dto
-        user.PasswordHash = userDto.Password;
+        user.FirstName = userDto.FirstName;
+        user.LastName = userDto.LastName;
+        user.MiddleName = userDto.MiddleName;
+
+        // ХЭШИРУЕМ ПАРОЛЬ:
+        user.PasswordHash = BCrypt.Net.BCrypt.HashPassword(userDto.Password);
 
         await appDbContext.Users.AddAsync(user);
         await appDbContext.SaveChangesAsync();
